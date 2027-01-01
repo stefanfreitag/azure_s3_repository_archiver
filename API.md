@@ -4,6 +4,8 @@
 
 ### Archiver <a name="Archiver" id="azure-devops-repository-archiver.Archiver"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 #### Initializers <a name="Initializers" id="azure-devops-repository-archiver.Archiver.Initializer"></a>
 
 ```typescript
