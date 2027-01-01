@@ -10,7 +10,8 @@ const project = new awscdk.AwsCdkConstructLibrary({
     twitter: 'stefanfreitag',
     announce: false,
   },
-  cdkVersion: '2.233.0',
+  cdkVersion: '2.280.1',
+  jsiiVersion: '~7.1.0',
   description: 'Archive Azure DevOps git repositories to AWS S3',
   codeCov: true,
   defaultReleaseBranch: 'main',
@@ -20,7 +21,12 @@ const project = new awscdk.AwsCdkConstructLibrary({
     },
   },
   devContainer: true,
-  devDeps: ['@aws-cdk/integ-tests-alpha@2.233.0-alpha.0', '@aws-cdk/integ-runner@2.193.2', 'ts-node'],
+  githubOptions: {
+    pullRequestLintOptions: {
+      trigger: 'pull_request',
+    },
+  },
+  devDeps: ['@aws-cdk/integ-tests-alpha@2.280.1-alpha.0', '@aws-cdk/integ-runner@2.210.3', 'ts-node'],
   keywords: ['aws', 'azure-devops', 'cdk', 'backup', 's3'],
   name: 'azure-devops-repository-archiver',
   majorVersion: 1,

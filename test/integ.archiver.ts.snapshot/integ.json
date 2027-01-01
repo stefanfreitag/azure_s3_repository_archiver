@@ -1,5 +1,5 @@
 {
-  "version": "29.0.0",
+  "version": "56.0.0",
   "testCases": {
     "MyTestCase/DefaultTest": {
       "stacks": [
@@ -11,5 +11,7 @@
       "assertionStack": "MyTestCase/DefaultTest/DeployAssert",
       "assertionStackName": "MyTestCaseDefaultTestDeployAssertD814CC8D"
     }
-  }
+  },
+  "enableLookups": true,
+  "minimumCliVersion": "2.1153.0"
 }

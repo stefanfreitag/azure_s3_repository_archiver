@@ -1,0 +1,84 @@
+{
+  "/MyTestCase/DefaultTest/DeployAssert": [
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "MyTestCaseDefaultTestDeployAssertD814CC8D.template.json"
+    }
+  ],
+  "/MyTestCase/DefaultTest/DeployAssert/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    }
+  ],
+  "/MyTestCase/DefaultTest/DeployAssert/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    }
+  ],
+  "/MyTestCase/DefaultTest/DeployAssert/AwsApiCallS3getBucketVersioninge444df33c5d3158a12255bf6c1a12c4a/Default": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": "*"
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": "*"
+    }
+  ],
+  "/MyTestCase/DefaultTest/DeployAssert/AwsApiCallS3getBucketVersioninge444df33c5d3158a12255bf6c1a12c4a/AssertionResults": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AssertionResultsAwsApiCallS3getBucketVersioninge444df33c5d3158a12255bf6c1a12c4a"
+    }
+  ],
+  "/MyTestCase/DefaultTest/DeployAssert/SingletonFunction1488541a7b23466481b69b4408076b81/Role": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SingletonFunction1488541a7b23466481b69b4408076b81Role37ABCE73"
+    }
+  ],
+  "/MyTestCase/DefaultTest/DeployAssert/SingletonFunction1488541a7b23466481b69b4408076b81/Handler": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SingletonFunction1488541a7b23466481b69b4408076b81HandlerCD40AE9F"
+    }
+  ],
+  "/MyTestCase/DefaultTest/DeployAssert/AwsApiCallS3getBucketEncryptione444df33c5d3158a12255bf6c1a12c4a/Default": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": "*"
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": "*"
+    }
+  ],
+  "/MyTestCase/DefaultTest/DeployAssert/AwsApiCallS3getBucketEncryptione444df33c5d3158a12255bf6c1a12c4a/AssertionResults": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AssertionResultsAwsApiCallS3getBucketEncryptione444df33c5d3158a12255bf6c1a12c4a"
+    }
+  ],
+  "/MyTestCase/DefaultTest/DeployAssert/AwsApiCallS3getBucketVersioninge444df33c5d3158a12255bf6c1a12c4a/Default/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AwsApiCallS3getBucketVersioninge444df33c5d3158a12255bf6c1a12c4a"
+    }
+  ],
+  "/MyTestCase/DefaultTest/DeployAssert/AwsApiCallS3getBucketEncryptione444df33c5d3158a12255bf6c1a12c4a/Default/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AwsApiCallS3getBucketEncryptione444df33c5d3158a12255bf6c1a12c4a"
+    }
+  ]
+}
