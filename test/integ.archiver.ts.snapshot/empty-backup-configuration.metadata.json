@@ -1,0 +1,176 @@
+{
+  "/empty-backup-configuration": [
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "empty-backup-configuration.template.json"
+    }
+  ],
+  "/empty-backup-configuration/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    }
+  ],
+  "/empty-backup-configuration/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    }
+  ],
+  "/empty-backup-configuration/archiver/loggroupKey": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "description": "*",
+        "enableKeyRotation": true,
+        "pendingWindow": "*",
+        "keyUsage": "ENCRYPT_DECRYPT",
+        "keySpec": "SYMMETRIC_DEFAULT"
+      }
+    }
+  ],
+  "/empty-backup-configuration/archiver/loggroup": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "encryptionKey": "*",
+        "retention": 30
+      }
+    }
+  ],
+  "/empty-backup-configuration/archiver/notifications": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "displayName": "*",
+        "masterKey": "*"
+      }
+    }
+  ],
+  "/empty-backup-configuration/archiver/destination": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "blockPublicAccess": "*",
+        "encryption": "S3_MANAGED",
+        "enforceSSL": true,
+        "removalPolicy": "retain",
+        "lifecycleRules": [
+          {
+            "transitions": "*",
+            "noncurrentVersionTransitions": [
+              {
+                "storageClass": "*"
+              },
+              {
+                "storageClass": "*"
+              },
+              {
+                "storageClass": "*"
+              }
+            ]
+          }
+        ],
+        "publicReadAccess": false,
+        "versioned": true
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addLifecycleRule": [
+          {
+            "transitions": "*",
+            "noncurrentVersionTransitions": [
+              {
+                "storageClass": "*"
+              },
+              {
+                "storageClass": "*"
+              },
+              {
+                "storageClass": "*"
+              }
+            ]
+          },
+          "*",
+          "*"
+        ]
+      }
+    }
+  ],
+  "/empty-backup-configuration/archiver/s3-bucket-arn": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "archivers3bucketarn4FD82B78"
+    }
+  ],
+  "/empty-backup-configuration/archiver/log-group-arn": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "archiverloggrouparn20EFDA53"
+    }
+  ],
+  "/empty-backup-configuration/archiver/kms-key": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "archiverkmskey096108C8"
+    }
+  ],
+  "/empty-backup-configuration/archiver/sns-topic-arn": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "archiversnstopicarnDD9E4A24"
+    }
+  ],
+  "/empty-backup-configuration/Publish/Output{\"Ref\":\"archiverdestination9B9DDE6E\"}": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PublishOutputRefarchiverdestination9B9DDE6EE534F89C"
+    }
+  ],
+  "/empty-backup-configuration/Publish/Output{\"Fn::GetAtt\":[\"archiverdestination9B9DDE6E\",\"Arn\"]}": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PublishOutputFnGetAttarchiverdestination9B9DDE6EArnD3A309C1"
+    }
+  ],
+  "/empty-backup-configuration/archiver/loggroupKey/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "archiverloggroupKey7BCF083C"
+    }
+  ],
+  "/empty-backup-configuration/archiver/loggroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "archiverloggroup7C048019"
+    }
+  ],
+  "/empty-backup-configuration/archiver/notifications/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "archivernotifications2E31B1D9"
+    }
+  ],
+  "/empty-backup-configuration/archiver/destination/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "archiverdestination9B9DDE6E"
+    }
+  ],
+  "/empty-backup-configuration/archiver/destination/Policy": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "bucket": "*"
+      }
+    }
+  ],
+  "/empty-backup-configuration/archiver/destination/Policy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "archiverdestinationPolicyC948AFFF"
+    }
+  ]
+}

@@ -3,6 +3,8 @@
   "archiverloggroupKey7BCF083C": {
    "Type": "AWS::KMS::Key",
    "Properties": {
+    "Description": "Azure DevOps git repository archiver",
+    "EnableKeyRotation": true,
     "KeyPolicy": {
      "Statement": [
       {
@@ -55,8 +57,6 @@
      ],
      "Version": "2012-10-17"
     },
-    "Description": "Azure DevOps git repository archiver",
-    "EnableKeyRotation": true,
     "KeySpec": "SYMMETRIC_DEFAULT",
     "KeyUsage": "ENCRYPT_DECRYPT",
     "PendingWindowInDays": 7
@@ -236,23 +236,17 @@
     "Ref": "archivernotifications2E31B1D9"
    }
   },
-  "ExportsOutputRefarchiverdestination9B9DDE6EBE1641C9": {
+  "PublishOutputRefarchiverdestination9B9DDE6EE534F89C": {
    "Value": {
     "Ref": "archiverdestination9B9DDE6E"
-   },
-   "Export": {
-    "Name": "empty-backup-configuration:ExportsOutputRefarchiverdestination9B9DDE6EBE1641C9"
    }
   },
-  "ExportsOutputFnGetAttarchiverdestination9B9DDE6EArn0B50F630": {
+  "PublishOutputFnGetAttarchiverdestination9B9DDE6EArnD3A309C1": {
    "Value": {
     "Fn::GetAtt": [
      "archiverdestination9B9DDE6E",
      "Arn"
     ]
-   },
-   "Export": {
-    "Name": "empty-backup-configuration:ExportsOutputFnGetAttarchiverdestination9B9DDE6EArn0B50F630"
    }
   }
  },

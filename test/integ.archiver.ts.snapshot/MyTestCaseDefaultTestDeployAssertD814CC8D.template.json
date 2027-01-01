@@ -1,6 +1,6 @@
 {
  "Resources": {
-  "AwsApiCallS3getBucketVersioning": {
+  "AwsApiCallS3getBucketVersioninge444df33c5d3158a12255bf6c1a12c4a": {
    "Type": "Custom::DeployAssert@SdkCallS3getBucketVersioning",
    "Properties": {
     "ServiceToken": {
@@ -14,11 +14,26 @@
     "expected": "{\"$ObjectLike\":{\"Status\":\"Enabled\"}}",
     "parameters": {
      "Bucket": {
-      "Fn::ImportValue": "empty-backup-configuration:ExportsOutputRefarchiverdestination9B9DDE6EBE1641C9"
+      "Fn::Join": [
+       "",
+       [
+        "\"",
+        {
+         "Fn::GetStackOutput": {
+          "StackName": "empty-backup-configuration",
+          "Region": {
+           "Ref": "AWS::Region"
+          },
+          "OutputName": "PublishOutputRefarchiverdestination9B9DDE6EE534F89C"
+         }
+        },
+        "\""
+       ]
+      ]
      }
     },
     "flattenResponse": "false",
-    "salt": "1677409293667"
+    "salt": "1798836287210"
    },
    "UpdateReplacePolicy": "Delete",
    "DeletionPolicy": "Delete"
@@ -74,7 +89,13 @@
          "Effect": "Allow",
          "Resource": [
           {
-           "Fn::ImportValue": "empty-backup-configuration:ExportsOutputFnGetAttarchiverdestination9B9DDE6EArn0B50F630"
+           "Fn::GetStackOutput": {
+            "StackName": "empty-backup-configuration",
+            "Region": {
+             "Ref": "AWS::Region"
+            },
+            "OutputName": "PublishOutputFnGetAttarchiverdestination9B9DDE6EArnD3A309C1"
+           }
           }
          ]
         }
@@ -87,12 +108,12 @@
   "SingletonFunction1488541a7b23466481b69b4408076b81HandlerCD40AE9F": {
    "Type": "AWS::Lambda::Function",
    "Properties": {
-    "Runtime": "nodejs14.x",
+    "Runtime": "nodejs26.x",
     "Code": {
      "S3Bucket": {
       "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
      },
-     "S3Key": "beae3b1b0c87f0080a6cfa00b9b4dc7b4bbe58a4027c78a961d1b0d0a3eba128.zip"
+     "S3Key": "474eafa635108c065fd9dcf40753d607b927be212838f840232333504ccfda2d.zip"
     },
     "Timeout": 120,
     "Handler": "index.handler",
@@ -101,10 +122,14 @@
       "SingletonFunction1488541a7b23466481b69b4408076b81Role37ABCE73",
       "Arn"
      ]
+    },
+    "LoggingConfig": {
+     "LogFormat": "JSON",
+     "ApplicationLogLevel": "FATAL"
     }
    }
   },
-  "AwsApiCallS3getBucketEncryption": {
+  "AwsApiCallS3getBucketEncryptione444df33c5d3158a12255bf6c1a12c4a": {
    "Type": "Custom::DeployAssert@SdkCallS3getBucketEncryption",
    "Properties": {
     "ServiceToken": {
@@ -118,29 +143,44 @@
     "expected": "{\"$ObjectLike\":{\"ServerSideEncryptionConfiguration\":{\"Rules\":[{\"ApplyServerSideEncryptionByDefault\":{\"SSEAlgorithm\":\"AES256\"}}]}}}",
     "parameters": {
      "Bucket": {
-      "Fn::ImportValue": "empty-backup-configuration:ExportsOutputRefarchiverdestination9B9DDE6EBE1641C9"
+      "Fn::Join": [
+       "",
+       [
+        "\"",
+        {
+         "Fn::GetStackOutput": {
+          "StackName": "empty-backup-configuration",
+          "Region": {
+           "Ref": "AWS::Region"
+          },
+          "OutputName": "PublishOutputRefarchiverdestination9B9DDE6EE534F89C"
+         }
+        },
+        "\""
+       ]
+      ]
      }
     },
     "flattenResponse": "false",
-    "salt": "1677409293668"
+    "salt": "1798836287212"
    },
    "UpdateReplacePolicy": "Delete",
    "DeletionPolicy": "Delete"
   }
  },
  "Outputs": {
-  "AssertionResultsAwsApiCallS3getBucketVersioning": {
+  "AssertionResultsAwsApiCallS3getBucketVersioninge444df33c5d3158a12255bf6c1a12c4a": {
    "Value": {
     "Fn::GetAtt": [
-     "AwsApiCallS3getBucketVersioning",
+     "AwsApiCallS3getBucketVersioninge444df33c5d3158a12255bf6c1a12c4a",
      "assertion"
     ]
    }
   },
-  "AssertionResultsAwsApiCallS3getBucketEncryption": {
+  "AssertionResultsAwsApiCallS3getBucketEncryptione444df33c5d3158a12255bf6c1a12c4a": {
    "Value": {
     "Fn::GetAtt": [
-     "AwsApiCallS3getBucketEncryption",
+     "AwsApiCallS3getBucketEncryptione444df33c5d3158a12255bf6c1a12c4a",
      "assertion"
     ]
    }
